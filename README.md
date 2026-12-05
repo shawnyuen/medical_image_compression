@@ -1,5 +1,9 @@
 # medical_image_compression
 
+## survey
+### A Survey on Medical Image Compression - From Traditional to Learning-Based Approaches IEEE TRPMS 2026
+
+## methods
 ### Learned Lossless Medical Image Compression via Dual Transform and Subimage-wise Auto-regression SPIC 2026 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0923596525002012)
 ### CoD-Lite - Real-Time Diffusion-Based Generative Image Compression 2026 [[paper]](https://arxiv.org/abs/2604.12525)
 ### Learned Image Compression via Sparse Attention and Adaptive Frequency CVPR 2026 [[paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learned_Image_Compression_via_Sparse_Attention_and_Adaptive_Frequency_CVPR_2026_paper.html)
